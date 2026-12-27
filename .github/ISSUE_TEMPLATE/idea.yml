@@ -1,0 +1,10 @@
+name: Idea
+description: Suggest a feature or another site
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like PiXiv to do, and why?
+    validations:
+      required: true

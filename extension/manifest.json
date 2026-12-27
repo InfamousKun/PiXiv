@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "PiXiv",
+  "version": "1.2.0",
+  "description": "Adds a download button below media on X, Pixiv and Instagram, saves the original file and remembers what you saved.",
+  "minimum_chrome_version": "120",
+  "permissions": ["declarativeNetRequestWithHostAccess", "downloads", "offscreen", "storage", "unlimitedStorage"],
+  "host_permissions": ["https://www.pixiv.net/*", "https://i.pximg.net/*"],
+  "icons": { "16": "icon16.png", "32": "icon32.png", "48": "icon48.png", "128": "icon128.png" },
+  "action": { "default_title": "PiXiv", "default_icon": { "16": "icon16.png", "32": "icon32.png" } },
+  "background": { "service_worker": "background.js", "type": "module" },
+  "declarative_net_request": {
+    "rule_resources": [{ "id": "referer", "enabled": true, "path": "rules.json" }]
+  },
+  "content_scripts": [
+    { "matches": ["https://x.com/*"], "js": ["x-page.js"], "run_at": "document_start", "world": "MAIN" },
+    { "matches": ["https://x.com/*"], "js": ["x.js", "buttons.js"], "css": ["buttons.css"], "run_at": "document_start" },
+    { "matches": ["https://www.instagram.com/*"], "js": ["instagram-page.js"], "run_at": "document_start", "world": "MAIN" },
+    { "matches": ["https://www.instagram.com/*"], "js": ["instagram-data.js", "instagram.js", "buttons.js"], "css": ["buttons.css"], "run_at": "document_start" },
+    { "matches": ["https://www.pixiv.net/*"], "js": ["pixiv.js", "buttons.js"], "css": ["buttons.css"], "run_at": "document_start" }
+  ]
+}

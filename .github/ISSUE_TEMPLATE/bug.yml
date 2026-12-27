@@ -1,0 +1,30 @@
+name: Something isn't working
+description: A missing button, a failed download or anything else that looks wrong
+labels: [bug]
+body:
+  - type: dropdown
+    id: site
+    attributes:
+      label: Which site?
+      options: [X, Pixiv, Instagram]
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the page
+      description: Leave it out if the post is private.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+      description: If the button says Retry, hover over it and copy the message.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: PiXiv version and Chrome version
+      description: Both are on chrome://extensions and chrome://version.
+    validations:
+      required: true

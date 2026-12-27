@@ -86,6 +86,6 @@ Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 
-The code is [MIT](LICENSE) licensed. The artwork used for the icon belongs to its artist and is not covered by the MIT license.
+The code is [MIT](LICENSE) licensed. The icon is an AI-generated image made by InfamousKun.
 
 Save only what you have the right to save, and respect the creators' wishes. PiXiv is not affiliated with X, pixiv Inc. or Instagram.

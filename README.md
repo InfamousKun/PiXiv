@@ -84,6 +84,10 @@ node --test
 
 Want to help? See [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Support
+
+[Support me on Ko-fi](https://ko-fi.com/infamouskun)
+
 ## License
 
 The code is [MIT](LICENSE) licensed. The icon is an AI-generated image made by InfamousKun.

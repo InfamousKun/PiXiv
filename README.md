@@ -2,7 +2,7 @@
 <h1 align="center">PiXiv</h1>
 <p align="center">Chrome extension that saves photos, videos and artwork from X, Pixiv and Instagram in the best quality the site serves, and remembers what you already have.</p>
 <p align="center">
-  <a href="https://github.com/InfamousKun/PiXiv/actions/workflows/test.yml"><img src="https://github.com/InfamousKun/PiXiv/actions/workflows/test.yml/badge.svg" alt="Tests"></a>
+  <a href="https://github.com/InfamousKun/InstPiXiv/actions/workflows/test.yml"><img src="https://github.com/InfamousKun/InstPiXiv/actions/workflows/test.yml/badge.svg" alt="Tests"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue" alt="MIT license"></a>
 </p>
 <p align="center"><img src="docs/buttons.png" alt="The four button states: Download, Saving, Saved and Retry, on light and dark pages" width="480"></p>
@@ -26,7 +26,7 @@
 
 You need Google Chrome 120 or newer.
 
-1. Download the ZIP from the [latest release](https://github.com/InfamousKun/PiXiv/releases/latest), right-click it and choose **Extract All**. Put the folder somewhere it can stay.
+1. Download the ZIP from the [latest release](https://github.com/InfamousKun/InstPiXiv/releases/latest), right-click it and choose **Extract All**. Put the folder somewhere it can stay.
 2. In Chrome, open `chrome://extensions` and turn on **Developer mode** at the top right.
 3. Click **Load unpacked** and choose the **`extension`** folder.
 4. Refresh any X, Pixiv or Instagram tabs that were already open.
@@ -38,7 +38,7 @@ You need Google Chrome 120 or newer.
 - **Instagram** compresses photos when they are uploaded, so the photographer's own file is not available. Some videos may also have a sharper stream with separate sound, which PiXiv does not use.
 - **Live broadcasts** on X, and **story highlights, direct messages and profile pictures** on Instagram, are not supported.
 - **Saving a lot from Instagram quickly** can make it ask you to wait a few minutes.
-- These sites change often. If a button goes missing, [open an issue](https://github.com/InfamousKun/PiXiv/issues).
+- These sites change often. If a button goes missing, [open an issue](https://github.com/InfamousKun/InstPiXiv/issues).
 
 ## Privacy
 
